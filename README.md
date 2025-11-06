@@ -15,12 +15,14 @@ Automatically adds the previous and next track from the same directory to the VL
 1. Copy `auto_dir_enqueue.lua` to your user interface folder (create the folder if needed):
    - Windows: `%APPDATA%\vlc\lua\intf\`
    - Linux: `~/.local/share/vlc/lua/intf/` (alternatively `~/.config/vlc/lua/intf/`)
+   - Linux Flatpak: `~/.var/app/org.videolan.VLC/data/vlc/lua/intf/`
    - macOS: `~/Library/Application Support/org.videolan.vlc/lua/intf/`
 
 2. Enable the interface (choose one):
    - Option A: persistently via VLC config `vlcrc` (user file)
      - Windows: `%APPDATA%\vlc\vlcrc`
      - Linux: `~/.config/vlc/vlcrc`
+     - Linux Flatpak: `~/.var/app/org.videolan.VLC/config/vlc/vlcr`
      - macOS: `~/Library/Preferences/org.videolan.vlc/vlcrc`
      - Set/add the following lines:
        ```
