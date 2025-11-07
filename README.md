@@ -22,7 +22,7 @@ Automatically adds the previous and next track from the same directory to the VL
    - Option A: persistently via VLC config `vlcrc` (user file)
      - Windows: `%APPDATA%\vlc\vlcrc`
      - Linux: `~/.config/vlc/vlcrc`
-     - Linux Flatpak: `~/.var/app/org.videolan.VLC/config/vlc/vlcr`
+     - Linux Flatpak: `~/.var/app/org.videolan.VLC/config/vlc/vlcrc`
      - macOS: `~/Library/Preferences/org.videolan.vlc/vlcrc`
      - Set/add the following lines:
        ```
